@@ -1,0 +1,525 @@
+{
+  "urls": {
+    "https://www.linkedin.com/job-alert-email-unsubscribe?savedSearchId=15834969212&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByKWrkjBgTGCV3gFh3%2FyvRQ%3D%3D&midToken=AQHXayMFJSwiRQ&midSig=1w_i414l0rGIw1&ek=email_job_alert_digest_01&e=5dd2p-mwx87tu6-wq&eid=5dd2p-mwx87tu6-wq&m=unsub&ts=unsub&li=0&t=plh": {
+      "first_seen": "2026-11-26T07:38:22.820416+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "1a7cf3e6ce3f21b8f5e166e3c289635ff0c9ef76c523a4960234532c19453682",
+      "sender": "jobalerts-noreply@linkedin.com"
+    },
+    "https://07.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%248P15o0HTEHEPO1inkimimg%3D%3D%24dMzgj6DbqQ40K88WGZD%2Fq8nN7TW7esvTDigTYDIqUux33XuA7OIqJ05EL5uY%0AQkCB8YmgkDkvGVO6eGB%2F0g03RS7auQsDKr8UCpkdZdn69rW48184sAfD5O%2Bi%0AWm%2FNcoQiC1Znkn4s4t6%2BLQaK9WhNBgdhocvB8wU7iJpveNSWSpQ7joB0T%2F11%0Ap0kaXunxg%2FLnG5yFETK0riJXDmBAeq1DQw4FpQ9MmG5aPsSIycOmc8Bx8rEu%0ABR3rRyB18j8kJ9fb3Cg7ly8tdUTQ4rabviupnWVIG56eovf2gO%2FW%2Fo9%2FuJPR%0AhezeV9MmEj9%2F3Lef9vN0MdUpcZKzqKt93cn3X13CSbdGkEKUvzSQEr%2Bd96yA%0AmjZCDeGsKUo14ob2bJ3Av6ZJ&1=1": {
+      "first_seen": "2026-11-26T07:38:37.391515+00:00",
+      "status": "SUCCESS",
+      "url_hash": "9c30cabdc18a586c14277c365d480c64adcd77207ba041dd0f9673ed51675500",
+      "sender": "opentable@em.opentable.com"
+    },
+    "https://healthvc.substack.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjYzMjgyMjEsImlhdCI6MTc5NTY3MjU1MCwiZXhwIjoxODI3MjA4NTUwLCJpc3MiOiJwdWItMTUxMDY1OSIsInN1YiI6ImRpc2FibGVfZW1haWwifQ.Pyv1xbW1PsOy1bO9TaMixEImCwh2q8AUy2QBd3-q5_s&all_sections=true": {
+      "first_seen": "2026-11-26T07:38:41.947747+00:00",
+      "status": "SUCCESS",
+      "url_hash": "01962f86fde178836b14354b3c82ba73f3b56f0259185c00eee81fcc3697fe88",
+      "sender": "healthvc@substack.com"
+    },
+    "https://link.touchofmodern.com/contactsPreferences/v2/unsubscribe/?b=6a0c75599c08a1ea49814396&c=6ac3548938a85b1cd4d6b900&payload=LxxLJPq6TIH6UMWA4nCkD1vNgBCjL_AOmVhHAwdkOlD6YyUgeijEjQH-OuLtF_G18Y9dZM7jMq4aiCVzwuEBNI9cDRwxYX-M8YY1AhREaoXvBlRTE51-8A6ammyaUham0zCA&headerUnsub=true": {
+      "first_seen": "2026-11-26T07:38:45.035745+00:00",
+      "status": "SUCCESS",
+      "url_hash": "03352e9e1c9ac2a246d2a35688e3cda0802053760d04f5f38e1efe7313cc5fad",
+      "sender": "hello@send.touchofmodern.com"
+    },
+    "https://links.iterable.com/s/uh/5VVyyDXSEOyo8L8W-49aGMAslY5VkXUorX77dzc7fVk9tO49x1pfR6FKZ1nmwldkgiMDN_wOHTbCvtPxTsgu_JvkLWbhhTrYbqWcrPg7VCz2u97jxToguBW_zZiL8x1lHrdPLhoLmTGgvXzY_1QaURucIMKyNFeQjsxl5SQ6bY8J3fiGYB4WzVcMnmXSBGHekwlUtV1q7O3TKecL/4vNcTCr7FaHMq7Ivzl0jJ5SjbJ0FltuN/26": {
+      "first_seen": "2026-11-26T07:39:47.561816+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "d735b74bb7d79cc5e544ef6d2f57478d727e019bb1ce33e52428a2b777fc922c",
+      "sender": "hello-us@newsletter.emailbenefithub.com"
+    },
+    "https://www.cirquedusoleil.com/en/cirque-club/form/Subscribe?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI3MzA5NDYxIiwicyI6IjcxMDg2NzYyMSIsImxpZCI6IjMxOTAiLCJqIjoiMTkwMzg2MCIsImpiIjoiNDE5ODAiLCJkIjoiNzAyNjMifQ.8Ui9j5UcCdAPw9If13TKBLVGXJoMzgNbjUgWpfXNvtw": {
+      "first_seen": "2026-11-26T07:39:50.941483+00:00",
+      "status": "SUCCESS",
+      "url_hash": "3587bedfa89cea524f86e25c95baeba1a5883215a5bd4d1c7b15b5d5c546016d",
+      "sender": "contact@email.cirquedusoleil.com"
+    },
+    "https://partner-api.glassdoor.com/email/oneClickUnsubscribe?key=oPgiyaP:8WVL8lppI82HXGIjSrk1A&emailType=SALARY_ALERT&emailCategory=SALARY_ALERT&encryptedUserId=59B3F36338626DF34E7168C6F5314908&utm_medium=email&utm_source=salaryalert&utm_campaign=salaryalert&utm_content=salary-alert-unsubscribe": {
+      "first_seen": "2026-11-26T07:39:53.687192+00:00",
+      "status": "ERROR",
+      "url_hash": "9ba63043660377f9b3d7a72eadff2d33663a914c333e5e1f2cbec49517d7f57d",
+      "sender": "noreply@glassdoor.com"
+    },
+    "https://news.randsinrepose.com/unsubscribe/?uuid=f8d304aa-53cf-40a1-8ea3-04a00dbf43ab&key=291255da21f66071305f848dde82b85ba6c5a0c6f41965f7b48ad4ccd1895562&newsletter=5fa67776-ac1f-4ca9-bae3-818e07e30279": {
+      "first_seen": "2026-11-26T07:39:59.056297+00:00",
+      "status": "SUCCESS",
+      "url_hash": "80234349ecfaed524e041873af427c83fd040ed0336e22480ab72adc8359c458",
+      "sender": "rands@news.randsinrepose.com"
+    },
+    "https://daffy.activehosted.com/box.php?nl=3&c=846&m=1031&s=cc187178526b6656aa91f330330bf14a&funcml=unsub2&luha=1": {
+      "first_seen": "2026-11-26T07:40:02.568932+00:00",
+      "status": "SUCCESS",
+      "url_hash": "9b57b6f45f9c2a37e63d8dd2041caaa9673f4580758d4257296ae403951a5e23",
+      "sender": "social@daffy.org"
+    },
+    "https://quiverquant.beehiiv.com/unsubscribe/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWJzY3JpYmVyX2lkIjoiYzNmZjA0MDAtZDllMS00YzQ4LTk5Y2EtOTdkY2IxM2JlZGY0IiwicG9zdF9pZCI6IjQ1ZGYzMzcwLWFkMzItNDJmZC1hNzkyLTg4NWYwMjg5ZWNmNyIsImxhc3RfcmVzb3VyY2VfZ3VpZCI6IlBvc3Q6NDVkZjMzNzAtYWQzMi00MmZkLWE3OTItODg1ZjAyODllY2Y3In0.TvAGIAFbu48Pcu9QaBpHTwTXfTIeR6LsC7n4nT0nCik": {
+      "first_seen": "2026-11-26T07:40:05.357222+00:00",
+      "status": "SUCCESS",
+      "url_hash": "4be071589cfc203228b8ff6a7152ab0cd32946e198b77bbb72479c4ffc944dfd",
+      "sender": "info@quiverquant.com"
+    },
+    "https://thestranger.us4.list-manage.com/unsubscribe?u=d7708ba310556d83ed7895c57&id=f68155f481&t=h&e=780549d19b&c=db37e97507": {
+      "first_seen": "2026-11-26T07:40:07.998135+00:00",
+      "status": "SUCCESS",
+      "url_hash": "2bfe5fcc8ec03ffd5928e5383c72e3c5b3b73449c8bc6b9eda18846bc26b7283",
+      "sender": "promotions@thestranger.com"
+    },
+    "https://unsubscribe.resend.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250YWN0SWQiOiJkZDFjN2E1MS03MDg2LTQxYmQtYTEzZC1lMWY0MTQ5Y2Y4NGIiLCJicm9hZGNhc3RJZCI6ImJiMjVjZGY4LTI0ZjktNDZkNC05OTExLWQ3MjU4ZTA1MDZhZCIsInRlYW1JZCI6IjkxODJjODYwLTk2MTQtNDc2MC05MTUwLWQzYWZiZjgwNzgxNCIsImV4cCI6MTgyNzE4MTA0Nn0.9CDOp-Nmr0d8NCot1pm2T8Y4YFWmHL6F9m33IJTXoQk": {
+      "first_seen": "2026-11-26T07:40:10.251530+00:00",
+      "status": "SUCCESS",
+      "url_hash": "38597be4147486a7a9339e769c3547511d75ed5f173a1a83034fd5372dd0b334",
+      "sender": "hello@email.bitrig.com"
+    },
+    "https://sites.totalexpert.net/email-preferences?j=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuYmYiOjE3OTU1NTgxMzYsImlzcyI6InRvdGFsZXhwZXJ0Lm5ldCIsImRhdGEiOnsibGVhZF9pZCI6MzY4MjM0NDIwLCJyZWNpcGllbnRfZW1haWwiOiJhbmFuZC5rakBnbWFpbC5jb20iLCJ1c2VyX2lkIjoyMjUzODA3MCwib3JnX2lkIjo2MzUsImRvbWFpbiI6Imd1aWxkbW9ydGdhZ2UubmV0IiwiZW1haWxfbG9nX2lkIjo0MzMwODgyNzc2fX0.achhIMEZGmJToZJwzuDm9LaH-_yP181AyZ-NSq1afFA": {
+      "first_seen": "2026-11-26T07:40:15.403358+00:00",
+      "status": "SUCCESS",
+      "url_hash": "e27639adb3b2e7deeb1697ddeae9d5c57b7fc0b26af06715c513e9c2495f4604",
+      "sender": "jlambro@guildmortgage.net"
+    },
+    "https://trk2.cp20.com/ocunsub?d7ahj--bs1-zbb38s4&sl=4b7&t=5&ac=g8re": {
+      "first_seen": "2026-11-26T07:40:20.453134+00:00",
+      "status": "SUCCESS",
+      "url_hash": "378e68f7e5f2a260497730948f1c49015ad5aad8ab7f7e48293adcdfa0e9b23b",
+      "sender": "offers@alerts.offers.com"
+    },
+    "https://sendgrid-webhook.meetelise.com/unsubscribe/one-click?token=eyJiIjoxMDM1NTY2LCJjIjo1OTM1MDgsImVtIjoiYW5hbmQua2pAZ21haWwuY29tIiwiaWF0IjoxNzk1NjQyMDM4LCJvIjoxMzEsInMiOiIzanRzZTlzb29xcTM2ejJnIiwic2MiOiJtYXJrZXRpbmciLCJ2IjoxfQ.ciByzWysf8GBxw_IFSXV7NeyAFl62wVJ0pU4EWH_VXI": {
+      "first_seen": "2026-11-26T07:40:23.626497+00:00",
+      "status": "SUCCESS",
+      "url_hash": "ecc9f423a9329405bff89e94f19e9f87c6425641f750b39565f7fb0d4cda7ac1",
+      "sender": "averyi2@rentinquiries.com"
+    },
+    "https://pitch-force.us12.list-manage.com/unsubscribe?u=87f6cae045ed97150f1969493&id=d92bc16951&t=h&e=7fa19e1e8e&c=892a1d0d63": {
+      "first_seen": "2026-11-26T07:40:28.273542+00:00",
+      "status": "SUCCESS",
+      "url_hash": "f6779472cfc5724118ef74acb18bb97606b327c4c7640da92d47817c73d12fa6",
+      "sender": "events@ecovg.com"
+    },
+    "https://click.email.feverup.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiIxMDAwMDYwNDQiLCJzIjoiMTM3ODQ1ODAxNyIsImxpZCI6IjI5OSIsImoiOiIyMzQ0MzkzIiwiamIiOiI3MTUwIiwiZCI6IjEwMDIzMiJ9.FQAFGCl4pSFp-xAa2xJA_17NIY85LBamVTtKKk8qrao": {
+      "first_seen": "2026-11-26T07:40:30.349146+00:00",
+      "status": "SUCCESS",
+      "url_hash": "26c28c6f51d9ed5ea4a9cd63bb9e70f97f17b18c52a4953b648b8c4bfe16de29",
+      "sender": "candlelight@email.feverup.com"
+    },
+    "https://www.linkedin.com/series-notifications/?action=unsubscribe&memberToken=ADoAAACJqHEBLgvfJ8f_gxXaeuPEIouNDUp3wsU&newsletterId=6953437305957232640&newsletterTitle=Long": {
+      "first_seen": "2026-11-26T07:41:07.065475+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "a7a921ebe41b1181b270c6a64afa2dc04c8f4d2d36e03022dcd834c6e3af104d",
+      "sender": "newsletters-noreply@linkedin.com"
+    },
+    "https://audience.constantcontact.com/preferences/unsubscribe?m=001ldfYLqMHmosYepYPSlwWxA%3D%3D&ca=bb9e920f-8d57-4c3a-bfff-c09839099966&c=33fdae00-3497-11e9-8e49-d4ae529a7ef1": {
+      "first_seen": "2026-11-26T07:41:09.341189+00:00",
+      "status": "SUCCESS",
+      "url_hash": "684cb8f41ac2b3230d7adf4566aa3d8cac494ce8fa828aa5b4ce9d9a57abc5b6",
+      "sender": "info-unexpectedproductions.org@shared1.ccsend.com"
+    },
+    "https://blog.clubconnect.com/hs/subscription-preferences/v2/unsubscribe-all?data=aM2L-Qv5HXFvW53rmVJ3-d088V3Qp8Z3FBZwxW3rsDZT5dSWPWW3LQJWV3WxMQXW7jg6-02vPvKRW5PRJZD85yXSfW34Thrv29BggbW2R_dbv3Rpf15W98WxMJ76xTz8W8YCWG315Ff2sW629Km28t6QpH21g3": {
+      "first_seen": "2026-11-26T07:41:12.213598+00:00",
+      "status": "SUCCESS",
+      "url_hash": "65fbc6c5683ef319b47bf4464394655f12e96e941e638d08c5c146f50d0b9f03",
+      "sender": "programinfo@nasm.org"
+    },
+    "https://www.interactivebrokers.com/email/unsubscribe/?t=AAAAAAAAAAKQ2LgjNjD4amUgdMhpcSCHXR%2BveHvP7aftiWWb1Gj9MVTg57mEOI2GtPfqxAw7eYji1UseOEnSwjwa1tr2t%2BhZ4xos84lmKAvzlB8tRzjG%2BFtdD0%2Fg3EQ23QdftIT%2FdW7cnhegJSW8QBx3zc62EpPLEHkUPBmA4O6RnIunSy9%2FC32Ezw%3D%3D": {
+      "first_seen": "2026-11-26T07:41:19.517827+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "cbe43689abe6d63ad09ee5a8c876748f71e3715b94db66842e7f3933acdf1613",
+      "sender": "noresponse@email.interactivebrokers.com"
+    },
+    "https://acquisitionpublic.adidas.com/acq-api/consumer/marketing-email/optout?token=vqrXC5y37qgCNR3AzDkXuw5/R0vsjn8OMFlVp94aMTfG5aNOGVHKkra4A0OlbHCuSkpZlDzxvPsvPPjY2lpws/kIWmEDlKOzTINaJZbJ8L9lc2FuMx5d27WwGJQV6JMvkgWjBPY3hQ32ubUaMbooS4VDODiw9x4k6Fn51+Hzxug=b2699c120b4048cb9d0d96335a6b4d76ac02164769632b26&locale=EN_US&country=US&origin=aws": {
+      "first_seen": "2026-11-26T07:41:21.746598+00:00",
+      "status": "ERROR",
+      "url_hash": "7969b41ddf5436cd3fad7a2f88614fc49adf2d5dfb9c5723fbfc24bf528ee6a2",
+      "sender": "adidas@us-news.comms.adidas.com"
+    },
+    "https://kimblegroup.com/v1/redirect/unsubscribe?payload=Xl3y8zs92jnAQKJ6AJ9nkB2E722Yi4ekrGJvdWwk52_MAbgtc_AqzAnickl9S_cV0nz7mNWkNhZonkk1nmg9FRtmgyej35-7nB-tzfhKclOgraEsrg4zKT3VoyVLjkzK9mZjwfEMw87Tvj2ZqT2z93IM_fiwCKSPp-TfCb0oOhzTYS0LODZVHfHbTMU8jd5CEjNNkiRMsvuR6sZC7lBU3y-8fVnFJF3-JBSFCRzmdirP8AHlkwLx6L6vbZAPAA2BiKH9qs1jYAkwcFO0MThMccxhEAgJDmJwGl7lk81YMGRtHJOnI1NUQl-g7lAgvZwGM274w40ObHcDQxI2CQPc09irMxrjXi0uHh1zXGzLVyF67mdA-pu7IJRnByU6WIy_jdWa25ViqRHlOSveYemVbZ5B0qv50Bq1qeHrqyyK1Px0JEpGkkD4JGnSy3pSAlY5ACGfSyY4Ko-ZzKjeQa05wDI0pxDr856S8VMpnit2GuYrt-qafrjpindBLXYgYfxtQysAR_QHD4MDFStHfmevnP6VxIcr5qBTmR-feAGIgMMtG6luTqQl9cJBVb1wfEAX_ejsbtDj4GnS2HcZIpttQ3Q1BzTgYnzWQvX8r3vdXQ8FcL5LAi2QjSj5bCOdAf7lkcPCt-AIy6sX2W0N72WAZBEXQDonyYjPCvw8_XAK9ZFNjQWJQZNPb69sn7F0yMCEylM65GiB7Yl_Od9bFJ1TGRalkDgW-G_Jh4OEojfyaPRPZWdhMau8zlQfxIMTgEqaJAfE4EgZwrzOraPODkjOoZ2clKxJzdl-PzJhLClWe3yB1ulBcSOU3um4t_1pjcyfYNApXI2De6y5bkRJ4ddduA.Sw4uUYjlgeDciko7Ij7nRQ&dt=cont_regular": {
+      "first_seen": "2026-11-26T07:41:23.463786+00:00",
+      "status": "SUCCESS",
+      "url_hash": "f83675af9e1644299e8dd2c6806ddd85eb36f16ad8cf81f5c25d73046ca0fb47",
+      "sender": "kimble@kimblegroup.com"
+    },
+    "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=MCHu8Z&c=01EQV1MQFMSHC5XD8DYVVCCZD9&k=707bba514c0ad369efc88b8d7980a67e&st=gAAAAABrBzOt26QNkyGx81diZflbgJv4jAB2nv6-stqLj0ngzCIufg18hbo4i8gt_PErW0DL_nl9_2mDt06hutdt36fGFuQ30bp7NahhI7KSuxXw3yP3W4M%3D&m=01M5WPQD0V87H2DS7JMHEW6YDS&r=01M8A23J8SVRG45XKM27MQ22C8": {
+      "first_seen": "2026-11-26T07:41:28.560420+00:00",
+      "status": "SUCCESS",
+      "url_hash": "e57558705a98a9b9eaaec47892c668b667100679d588e7c2eac0ff74937b55ae",
+      "sender": "info@visbiome.com"
+    },
+    "https://www.creditkarma.com/notifications-preferences/direct-unsubscribe?forwardCtPayload=true&ctPayload=H4sIAAAAAAAAA2WQS2scMRCE%2F0ufx6weM3odEwi%2BOQTnFMIitVq28Iy0kTTLGuP%2FHvwgJM6poeqjq7t%2BPEGO4CChN0zqoIKUinNmQ0w4c2stkZoDhwlGB8e1XZSUs1gmODU6f1orPoAr%2B7pO4PdxXxs4GLSdVj%2FoavPF31GDCaIf%2Ftr3e3CgfUhRiYiRG5akFVZboXEWi9LKCvZOg3sCrGVQGcf3eft4InBAm88rTH%2FcNZeHW7oMcPC99D10bDnQX0DHRlTAATaKeRy2WvKoLZe7A%2F3ac%2FKXg0esexlXuNZO8fAxohOOXF9WXJOPrx%2BllS7HPtqXTGtkHBx8bTXub9wHWzJwoFALxqzhIRmjMc2EGLgMAv0yq6SWhYkoiLQng0Ypy5i13lKIiNIYBRP0xz5oO9KZyvhc40sZ36hTO1M83pzGzT7%2Bg17vB7f8q781KZ6ff%2F4GkmSNEgECAAA%3D&trackingId=5584faa431b6dc77f1639bca062b40e731ebef900de09572b22f59d5c44de8c31000&preferences=CREDIT_MONITORING&notificationId=6c7200981bf887cf4eccb13b2ca546f65502d2ee7ae8c86690099a9ebdcc3886&content_link=https%3A%2F%2Fwww.creditkarma.com%2Fnotifications-preferences%2Fdirect-unsubscribe%3FforwardCtPayload%3Dtrue%26ctPayload%3DH4sIAAAAAAAAA2WQS2scMRCE%252F0ufx6weM3odEwi%252BOQTnFMIitVq28Iy0kTTLGuP%252FHvwgJM6poeqjq7t%252BPEGO4CChN0zqoIKUinNmQ0w4c2stkZoDhwlGB8e1XZSUs1gmODU6f1orPoAr%252B7pO4PdxXxs4GLSdVj%252FoavPF31GDCaIf%252Ftr3e3CgfUhRiYiRG5akFVZboXEWi9LKCvZOg3sCrGVQGcf3eft4InBAm88rTH%252FcNZeHW7oMcPC99D10bDnQX0DHRlTAATaKeRy2WvKoLZe7A%252F3ac%252FKXg0esexlXuNZO8fAxohOOXF9WXJOPrx%252BllS7HPtqXTGtkHBx8bTXub9wHWzJwoFALxqzhIRmjMc2EGLgMAv0yq6SWhYkoiLQng0Ypy5i13lKIiNIYBRP0xz5oO9KZyvhc40sZ36hTO1M83pzGzT7%252Bg17vB7f8q781KZ6ff%252F4GkmSNEgECAAA%253D%26trackingId%3D5584faa431b6dc77f1639bca062b40e731ebef900de09572b22f59d5c44de8c31000%26preferences%3DCREDIT_MONITORING%26notificationId%3D6c7200981bf887cf4eccb13b2ca546f65502d2ee7ae8c86690099a9ebdcc3886": {
+      "first_seen": "2026-11-26T07:41:35.301462+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "b4a60d6c962e7f14b1a363641f4a0e9e47fc2168dd409bfa4a5f8ab21e96623d",
+      "sender": "notifications@mail.creditkarma.com"
+    },
+    "https://01.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%245vM3o0HmFWqqaucAVFFObQ%3D%3D%24LWmFt5yKJhDTx5IIWV1ywzusCL9V40J6hnPY6eOqPWVdR9aQESjyAVtzGn%2BM%0A131C8bWOP6eYREyUtall0YPw4ZVKlemtJqw4kfGm7S1aY%2BkPGG5HqrupBjKJ%0AujfxdYmwDJk6Z1%2FgMy62BAyW4MvU1F20qVIBhendDO8SUeXc4pY5sE891OGV%0AQUXDhluRTK5ZygD5W5cRT1BV74PNpaKqIpqr0rbEdL2Tz93Hu1XTaGZTnn9I%0APJnteJ3zSUqTRLjWKvOhBAOZz%2B0TovgjMyq9H5VjogX0KMooIaEE8DOP4uNR%0A%2FrehvpCYbTpvZ9IUTN1Wmb996eQd%2BMeKbr8%2BhYOB6qpVszGWRzuRxbJubgss%0AwRAnePRrBxZB5aSK7fpmmUz9&1=1": {
+      "first_seen": "2026-11-26T07:41:39.061730+00:00",
+      "status": "SUCCESS",
+      "url_hash": "af041a14573deb098b084d0368b4396c5950b5f2595b7cd9a6f843e0f8aea676",
+      "sender": "email@a.grubhub.com"
+    },
+    "https://api.cymbal.co/org/174/unsubscribe/U4UDJM0ejX79XkJqHRjDiBRa_R60z3SEL-UTqbaMhw6As6sJlarg3-l4AU4npcRo6kq4ankkNm04DJf8": {
+      "first_seen": "2026-11-26T07:41:41.672073+00:00",
+      "status": "ERROR",
+      "url_hash": "3e5237ff25016543c22424fc04674b36751783246fbc7a84032c4f773c8ee1de",
+      "sender": "info@nectarlounge.com"
+    },
+    "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=VPcsZi&c=01M0K3TPMKXQVVHAYDH2EZC86T&k=3e5fe71b21b4c73fb9744d5a008afe87&st=gAAAAABrBx87hbvIGdV9CyYt9rnGSAfoQKJUkOP6BqgRuS5FieZNyRoHwa1MBCe7P0KJ5VQE_sHjNT0aJoPntVkr9KPrRPh5qdfpFdY4kXmEVlesKbhJHGE%3D&m=01M86SVVYMBEZDWP7PWY5BFYJ2&r=01M89WZS68HDNZ7SK3DB025YC0": {
+      "first_seen": "2026-11-26T07:41:43.359837+00:00",
+      "status": "SUCCESS",
+      "url_hash": "bb081bae383b705014aabc265b33f6a518c0419d4c0d27e184eb7cb7987c90bb",
+      "sender": "christianbooknews@christianbook.com"
+    },
+    "https://shop.app/unsubscribe?d=eyJraWQiOiIxIiwiYWxnIjoiRWREU0EifQ.eyJzdWIiOjc5NTU0MjM5NCwiaWF0IjoxNzY2Njg4NDE2LCJ2ZXJzaW9uIjoiMi4wIiwidXVpZCI6IjAxOWI1NmQ1LTcyNjgtNzhiYi04ZGIwLTU2NDdjZTk1YjZlYiJ9.rGahq0HP9EKoYwaQl3VAV6YX6X-d3OsA66vRhxIZ96adEw_ojQg388c5GaMjOYR7EoTqfv0Psn2T8z4hjLNRCw": {
+      "first_seen": "2026-11-26T07:41:49.461175+00:00",
+      "status": "ERROR",
+      "url_hash": "42a18a67aa8c9cb8f13c981f761487e6fb07024609aab90cbd2e5174b462d4e8",
+      "sender": "noreply@email.shop.app"
+    },
+    "https://sites.totalexpert.net/email-preferences?j=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuYmYiOjE3OTU1NjE0OTMsImlzcyI6InRvdGFsZXhwZXJ0Lm5ldCIsImRhdGEiOnsibGVhZF9pZCI6MzMyMzQwODExLCJyZWNpcGllbnRfZW1haWwiOiJhbmFuZC5rakBnbWFpbC5jb20iLCJ1c2VyX2lkIjoyMjE4OTk0MSwib3JnX2lkIjozNSwiZG9tYWluIjoibG9hbmRlcG90LmNvbSIsImVtYWlsX2xvZ19pZCI6NDMzNjQzNjM2M319.m2xYKTTJ9o6BmbcNal5-tnWt9wRg3B1pvHyshT7r6CE": {
+      "first_seen": "2026-11-26T07:41:54.982860+00:00",
+      "status": "SUCCESS",
+      "url_hash": "6b08175ef0b29ab0cb72f60e81d55462210e39fae766f0a9d7b3e9a3c32b6df9",
+      "sender": "abukowski@loandepot.com"
+    },
+    "https://01.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%24B3t40LGI3%2FUA0YfAPglKfA%3D%3D%24I5WZhrp5Bsgnqcg3jOEW8LlkkOgt9adDohV4A0Msuqss%2FNnJmnWas%2B5laaQJ%0ACjDNPOPdsKSdz49kwQbLJaSUgxNyed%2B%2Fi55T8VRIqMAETqa0A7ZdgI6TXgwS%0Apsj5xrPANDKOytHo0NB5cdtueRRG%2BNxiEjt33CZJcaI7v7A%2Biv2QJwTI6c6T%0AP4LE6ykv3JnRcHWht2056thlYvQqyxr0DZRP%2BjZ0Y9%2FkzkfLJ2J3DowjJQfQ%0AkKZsZL5EceViETJ4sWox1PQt4G3ddD1orRJiEDpCuUAwulqDWjkFMDXuKQCs%0ARM8fFhHO1JmtLO3GGfZs&1=1": {
+      "first_seen": "2026-11-26T07:41:58.952791+00:00",
+      "status": "SUCCESS",
+      "url_hash": "d34d581f71f553cf993ad491a33330d151542c056e7cfd15146150c4b7d7844f",
+      "sender": "noreply@m.atomtickets.com"
+    },
+    "https://campaign-preferences.com/unsubscribe/HRxQmLgNCQWod7qLaml-Y7BM8QNfUzJq0GvTINnD2qA3YC13_FGmvt_ITihUO9GukkiA5lrozSpKBVZtaC9MVJ0ZxZsqiBoa2kc44QMop37py9OTn1QuzjJqUNeQUS5-AboiiDKd3MKpGMO51zc6vQAbQSXpiiL1bpd1wcQLrR8VVbyzHknH9B67ZbeJ96S0Kip-zL_je4BoCwt9PS8y2OiyQGZIfQNa4yXZ9LJ_ttS6lTXt4JMANanxilsCfmAxldI18M64ujmq1O6Kh9JWAFKz39wLPLOdDyT1Odp3_XBPU9F6KQ4s4h1BLCwAUtxxUWMzIwutYOBO8k-ce13PV1R9RkNe_CxgvuRG5Y4fmx5fNlEZG9aqTfQ=": {
+      "first_seen": "2026-11-26T07:42:01.495770+00:00",
+      "status": "SUCCESS",
+      "url_hash": "922b612ef5e9a94abde7c435e080f762ad6ad38841673a437ccaf69a8800eb08",
+      "sender": "thewalkclb.gmail.com@mrjeux.sqspmail.com"
+    },
+    "https://hs-43794645.s.hubspotemail.net/subscription-preferences/v2/unsubscribe-all?data=aM2L-Qv50_VQMcg6pnjf1XJW7R8P673-kzxxW2ZTHDZ2ry9NcW1p97dp8lXT13W4P__HK2nfWd_W71YhcR6fxvmcW9bT90L6LCFYHW125plW71_KwLW5sqD-63zcg8HW1S_CdC6Q67kDW7sSnF94dM7K9n6cbzHx2P3": {
+      "first_seen": "2026-11-26T07:42:03.930206+00:00",
+      "status": "SUCCESS",
+      "url_hash": "18f764add537e783126c83c4f6211042808d4fb3d5bce8625d37dfaf43248595",
+      "sender": "ramit.sethi@iwillteachyoutoberich.com"
+    },
+    "https://www.linkedin.com/mysettings-api/settingsApiEmailSubscriptionPost?lipi=urn%3Ali%3Apage%3Aemail_email_editorial_suggested_top_conversations_01%3Bh1lkXcVCRCC1CXFS69PE9g%3D%3D&midToken=AQHXayMFJSwiRQ&midSig=0iPGPZKd7CFIw1&trk=eml-email_editorial_suggested_top_conversations_01-oneClickUnsub-0-oneClickUnsub&trkEmail=eml-email_editorial_suggested_top_conversations_01-oneClickUnsub-0-oneClickUnsub-null-5dd2p~mwwdzeit~yb-null-null&eid=5dd2p-mwwdzeit-yb&loid=AQEblYEjVw66CwAAAaITzZ_pPcgYzjNb3TPaN5Pz_KbYSUhwxUQQ7bIL5Aekwh24qHh25eznxoL_ufRxhu6Iy6VyPa6SRJGLmycnuaigULhyNzYtmWE": {
+      "first_seen": "2026-11-26T07:42:13.858349+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "c4b405f024b713060b11c8707f5b3afacb5b9ff82a1174103842200b1b61cf0c",
+      "sender": "editors-noreply@linkedin.com"
+    },
+    "https://u32998914.ct.sendgrid.net/u/1/32998914.X6v8XhEeo7YMJpGt-i5tyEPcHiIuEBiA37Y3adu-_nloMDAwdTAwME_lXdOP_H_0UO23HcLrYYB0SiMrfrOWV3NM1z9KG7Gd7XvYqcTdiFt-KatdqxvIYeIvPWoS-W4N0zPR-hLctVxU_56qcWPDIz380_3iYo2_sN0240qEWbGO12D59s_JHFn-MPA-ZQ3v9qv5hSI9OeIvwAC6dK8nHEUc4B1ZLKHbYqRLhx9FA67nrTv58geA1AuMFD1HwRvgg3QWKhNLsRAxEtB75rndfhWrCx7pIN4A3thwO1dPhZLIotsCYylaYmGS6xhafynEdjkqi4LgVsI=.ZedvciUYmqRnTXqLt4EUyf1NFGQnMjSgWQ5Fxd9ddj9oMDAwdTAwMG9mH2jyIqgSsUkIBcCe_T-xujPWYLYCks_ORU9HGBhBq-UkHKfNVhqrmeozRkcHVg-zEgq-nfB2qVx8JOQ54D88uJ4zxTp1w8NzgCGyoxYCHF2uQ7g_gESwLTkRbdbFJ6DPQQPSYlQ2ElIURAvF_hshlvx7npa2lZjUHUniqrxKwOkRrZ-GbjSF_scqEgA2PXJLm7vRCQA6e6JJ_aQWM6_S3IBFkYxBp98tPAOc8v90wg48YaRBwkvAYmsvpNF7-A==": {
+      "first_seen": "2026-11-26T07:42:18.423192+00:00",
+      "status": "SUCCESS",
+      "url_hash": "80a0e5a702a671dca16beb676de5248e493c5d8050ccfca9439917432d701f16",
+      "sender": "info@thestreamable.com"
+    },
+    "https://click.email.yourcarpartners.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI1MTQwMDU1MjciLCJzIjoiMzc1NjQxNzUiLCJsaWQiOiIxODA1IiwiaiI6IjEwODM2OTgiLCJqYiI6IjIwMDEiLCJkIjoiMTEwMDcyIn0.kM2A9YxG0xXfHDzI81nzAwaR3UlZsKRfnU6gAEPpr4k": {
+      "first_seen": "2026-11-26T07:42:23.195050+00:00",
+      "status": "SUCCESS",
+      "url_hash": "a320ae68940122ecf59bbdbb08236a5bafd7d79620b0f28e8c37c6b212f25b5f",
+      "sender": "noreply@email.yourcarpartners.com"
+    },
+    "https://newsletter.pragmaticengineer.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjYyOTEyNjYsImlhdCI6MTc5NTYyNzk4OCwiZXhwIjoxODI3MTYzOTg4LCJpc3MiOiJwdWItNDU4NzA5Iiwic3ViIjoiZGlzYWJsZV9lbWFpbCJ9.4ophGI0TnfG_a6NhmthJaIslzfHhkHEMipv-qJceSO4&all_sections=true": {
+      "first_seen": "2026-11-26T07:42:29.270875+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "ed8b397c3627321419c1f32919ed5f63a21c444a27b9f79b961715c9b30eaa2d",
+      "sender": "pragmaticengineer@substack.com"
+    },
+    "https://preference-center.nordsec.com/notifications/unsubscribe?user_id=93607bea-a1c0-42fb-bdc3-e7da23a922a2&group_id=71875493-e85a-4de9-988b-f525fcd1a111": {
+      "first_seen": "2026-11-26T07:42:43.121058+00:00",
+      "status": "SUCCESS",
+      "url_hash": "4edf6507f8a70f1916782556fff0ae61b21d0322b66268799d9ed2d7cf3e38d9",
+      "sender": "no-reply@mail.nordvpn.com"
+    },
+    "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=N5VTe9&c=01KYX5SE0C9SS08GSR82ZGNPS9&k=5c29b1aa32707fb96456098c66361641&st=gAAAAABrBxC85b05LfsD4pFrc1blaSCPy60xVfBEeacZerD4x6KgyEkEJhihCZG3TLT-wb4iwGbUrzaSCekhR8JilQaMChd34wRHTRb_vudgWz8nAzqky00%3D&m=01M87GKXH26NBBX9WM480HAQDA&r=01M89SH45TWNZ48A1K1RKEVXVE": {
+      "first_seen": "2026-11-26T07:42:45.082327+00:00",
+      "status": "SUCCESS",
+      "url_hash": "1d9b4d0c3341032a3eb9ec530efeeba49db20b3cf7976fa8fc8f3271b8afe93e",
+      "sender": "hello@shopkynah.com"
+    },
+    "https://www.newcomer.co/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjY0MjUyNzEsImlhdCI6MTc5NTYyNTMxNSwiZXhwIjoxODI3MTYxMzE1LCJpc3MiOiJwdWItODI0MTYiLCJzdWIiOiJkaXNhYmxlX2VtYWlsIn0.4JT8YXzaPDDvp34rValZZq2yTh3xElsdwqNDoXkO9gM&all_sections=true": {
+      "first_seen": "2026-11-26T07:42:47.826903+00:00",
+      "status": "SUCCESS",
+      "url_hash": "f371b88b818f5e0ccf65044f513bd213c9b904d8252cd01ab425f30a5ee63b2a",
+      "sender": "newcomer@substack.com"
+    },
+    "https://e.customeriomail.com/unsubscribe/dgTlywsDAPncowP43KMDAaITkfexf8ZXJTU3Icv9Hg==?sig=506ed12b2ea0931bba655b6bb455e218": {
+      "first_seen": "2026-11-26T07:42:51.675899+00:00",
+      "status": "SUCCESS",
+      "url_hash": "d4abf392eabd0c4079c835334584fca2d4be499e82c21f30f0a44a6e70143eab",
+      "sender": "noreply@polymarket.com"
+    },
+    "https://audience.constantcontact.com/preferences/unsubscribe?m=001_y_e_hV3K1rofqMGQLj-Dg%3D%3D&ca=43d5fe24-96ac-42de-beda-6b3a31815077&c=a8e24e92-7175-11f1-ae85-02420a320002": {
+      "first_seen": "2026-11-26T07:42:54.833112+00:00",
+      "status": "SUCCESS",
+      "url_hash": "51827f4a9b181cd9c295f2f4e1a5715dadb31a739fbf3e5d9d20dd0dcb7ed6ac",
+      "sender": "info-newindiaabroad.com@shared1.ccsend.com"
+    },
+    "https://email.ezra.com/unsubscribe/dgSvzgkLAMTyA8PyAwGiE4tJp2-B_pPKgynSJBc=?sig=c47ed1858b4177cbeadfae323dbd3d85": {
+      "first_seen": "2026-11-26T07:42:57.272980+00:00",
+      "status": "SUCCESS",
+      "url_hash": "e99e837e21a23f2ed89fe7c53061309dbc723eb1c8a36c4c14d2c56fd21e62cb",
+      "sender": "hello@ezra.com"
+    },
+    "https://balboai.eomail1.com/unsubscribe?ep=1&l=d30c7d2a-f38b-11ed-be68-cd1701ef4139&lc=86091a6c-8f37-11ef-9174-05e719d26467&p=ac3f68de-e8e6-11f1-bbd5-4706b2085d13&pt=campaign&pv=5&spa=1795622349&t=1795624021&s=8948e858cbc864bdbdd3a0025b6a9c3fdda47e4f0f3616c0e6a464a3f6142ee0": {
+      "first_seen": "2026-11-26T07:42:59.654055+00:00",
+      "status": "SUCCESS",
+      "url_hash": "4bbd86e47298cd56869145ee92ac5586e4275d4ef2e898b255e6d28281c0d861",
+      "sender": "yeah@pointsyeah.com"
+    },
+    "https://go.nvidianews.com/u/MTU2LU9GTi03NDIAAAGlsnRqPP7F-BAWZiEwqVLqoHRiBEXu7DMZo6vnL_mEVZd_oNgUfsUmvtORfpZ29KmCMcl3FZc=?emailAddress=MTU2LU9GTi03NDIAAAGlsnRqO2HrpGAOCmuVhS84NApElEZOaZjWCg-V5pt9BQhaBNCkJJd2Y6giNsk2mTdTDBI": {
+      "first_seen": "2026-11-26T07:43:03.197293+00:00",
+      "status": "SUCCESS",
+      "url_hash": "c4eef298e982bac41b75eb0bef9e22e8081a10683e822f692f89ded532987520",
+      "sender": "news@nvidia.com"
+    },
+    "https://nutritionfacts.us5.list-manage.com/unsubscribe?u=c1bae6687e1e6ab175fb56913&id=40f9e497d1&t=h&e=91c725fe85&c=2dfd6acae8": {
+      "first_seen": "2026-11-26T07:43:09.934138+00:00",
+      "status": "USER_SKIPPED",
+      "url_hash": "ed65bc8a2f8beb5c5426340d5546f268673b0ac0f6cf9f9e481ee9170947a9df",
+      "sender": "no-reply@nutritionfacts.org"
+    },
+    "https://www.thepurse.co/unsubscribe/?uuid=bda196cb-53c3-465c-a664-15d9fa3abeb3&key=3791a3e15d0961e01081a1c6d7364ebb605877d5397e6116c2700afa121c873a&newsletter=2d70d057-fa31-4a4f-a94c-04e424635d8b": {
+      "first_seen": "2026-11-26T07:43:14.364107+00:00",
+      "status": "SUCCESS",
+      "url_hash": "9d02c06ddc5e898c06c5f890d3843c66415106160ffdabe68b1f3443b967ae82",
+      "sender": "noreply@thepurse.co"
+    },
+    "https://email.coveros.com/u/MzM1LUZFTC0yMTUAAAGlsjQ_dx9OASVPJKdXWfEXUlBtYRnN7sBpWfyVrnFZ_XHZuTH-KvxDDdBde5IdQAGoHW5rbh4=?emailAddress=MzM1LUZFTC0yMTUAAAGlsjQ_d8XOUz3RJguPk8TnUeTlOiEaDx4j8iTj6y-wH8OoKCKQTPmk_Ijog6sU3jEewfI": {
+      "first_seen": "2026-11-26T07:43:17.210085+00:00",
+      "status": "SUCCESS",
+      "url_hash": "02680bdbb1229957e66711a5ce72b9d68551fed70aac289e618672d48a01a09a",
+      "sender": "cs@m.coveros.com"
+    },
+    "https://www.venturecurator.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjoyNTg3NDk0ODksInBvc3RfaWQiOjIyNTg5NDM5OSwiaWF0IjoxNzk1NjE4NjYyLCJleHAiOjE4MjcxNTQ2NjIsImlzcyI6InB1Yi0xNTU1OTg0Iiwic3ViIjoiZGlzYWJsZV9lbWFpbCJ9.dMp8HwWCMtwf14eDdMyr48_yVhu3IhZIRwCGzr6UIr8&all_sections=true": {
+      "first_seen": "2026-11-26T07:43:19.970849+00:00",
+      "status": "SUCCESS",
+      "url_hash": "90bd6bf6d5879cd1c754bf519b1bfc1dd721f344c7ebfcef3a32461b0f9b528d",
+      "sender": "theventurecrew@substack.com"
+    }
+  },
+  "senders": {
+    "jobalerts-noreply@linkedin.com": {
+      "first_seen": "2026-11-26T07:38:22.820416+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://www.linkedin.com/job-alert-email-unsubscribe?savedSearchId=15834969212&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3ByKWrkjBgTGCV3gFh3%2FyvRQ%3D%3D&midToken=AQHXayMFJSwiRQ&midSig=1w_i414l0rGIw1&ek=email_job_alert_digest_01&e=5dd2p-mwx87tu6-wq&eid=5dd2p-mwx87tu6-wq&m=unsub&ts=unsub&li=0&t=plh"
+    },
+    "opentable@em.opentable.com": {
+      "first_seen": "2026-11-26T07:38:37.391515+00:00",
+      "status": "SUCCESS",
+      "url": "https://07.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%248P15o0HTEHEPO1inkimimg%3D%3D%24dMzgj6DbqQ40K88WGZD%2Fq8nN7TW7esvTDigTYDIqUux33XuA7OIqJ05EL5uY%0AQkCB8YmgkDkvGVO6eGB%2F0g03RS7auQsDKr8UCpkdZdn69rW48184sAfD5O%2Bi%0AWm%2FNcoQiC1Znkn4s4t6%2BLQaK9WhNBgdhocvB8wU7iJpveNSWSpQ7joB0T%2F11%0Ap0kaXunxg%2FLnG5yFETK0riJXDmBAeq1DQw4FpQ9MmG5aPsSIycOmc8Bx8rEu%0ABR3rRyB18j8kJ9fb3Cg7ly8tdUTQ4rabviupnWVIG56eovf2gO%2FW%2Fo9%2FuJPR%0AhezeV9MmEj9%2F3Lef9vN0MdUpcZKzqKt93cn3X13CSbdGkEKUvzSQEr%2Bd96yA%0AmjZCDeGsKUo14ob2bJ3Av6ZJ&1=1"
+    },
+    "healthvc@substack.com": {
+      "first_seen": "2026-11-26T07:38:41.947747+00:00",
+      "status": "SUCCESS",
+      "url": "https://healthvc.substack.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjYzMjgyMjEsImlhdCI6MTc5NTY3MjU1MCwiZXhwIjoxODI3MjA4NTUwLCJpc3MiOiJwdWItMTUxMDY1OSIsInN1YiI6ImRpc2FibGVfZW1haWwifQ.Pyv1xbW1PsOy1bO9TaMixEImCwh2q8AUy2QBd3-q5_s&all_sections=true"
+    },
+    "hello@send.touchofmodern.com": {
+      "first_seen": "2026-11-26T07:38:45.035745+00:00",
+      "status": "SUCCESS",
+      "url": "https://link.touchofmodern.com/contactsPreferences/v2/unsubscribe/?b=6a0c75599c08a1ea49814396&c=6ac3548938a85b1cd4d6b900&payload=LxxLJPq6TIH6UMWA4nCkD1vNgBCjL_AOmVhHAwdkOlD6YyUgeijEjQH-OuLtF_G18Y9dZM7jMq4aiCVzwuEBNI9cDRwxYX-M8YY1AhREaoXvBlRTE51-8A6ammyaUham0zCA&headerUnsub=true"
+    },
+    "hello-us@newsletter.emailbenefithub.com": {
+      "first_seen": "2026-11-26T07:39:47.561816+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://links.iterable.com/s/uh/5VVyyDXSEOyo8L8W-49aGMAslY5VkXUorX77dzc7fVk9tO49x1pfR6FKZ1nmwldkgiMDN_wOHTbCvtPxTsgu_JvkLWbhhTrYbqWcrPg7VCz2u97jxToguBW_zZiL8x1lHrdPLhoLmTGgvXzY_1QaURucIMKyNFeQjsxl5SQ6bY8J3fiGYB4WzVcMnmXSBGHekwlUtV1q7O3TKecL/4vNcTCr7FaHMq7Ivzl0jJ5SjbJ0FltuN/26"
+    },
+    "contact@email.cirquedusoleil.com": {
+      "first_seen": "2026-11-26T07:39:50.941483+00:00",
+      "status": "SUCCESS",
+      "url": "https://www.cirquedusoleil.com/en/cirque-club/form/Subscribe?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI3MzA5NDYxIiwicyI6IjcxMDg2NzYyMSIsImxpZCI6IjMxOTAiLCJqIjoiMTkwMzg2MCIsImpiIjoiNDE5ODAiLCJkIjoiNzAyNjMifQ.8Ui9j5UcCdAPw9If13TKBLVGXJoMzgNbjUgWpfXNvtw"
+    },
+    "rands@news.randsinrepose.com": {
+      "first_seen": "2026-11-26T07:39:59.056297+00:00",
+      "status": "SUCCESS",
+      "url": "https://news.randsinrepose.com/unsubscribe/?uuid=f8d304aa-53cf-40a1-8ea3-04a00dbf43ab&key=291255da21f66071305f848dde82b85ba6c5a0c6f41965f7b48ad4ccd1895562&newsletter=5fa67776-ac1f-4ca9-bae3-818e07e30279"
+    },
+    "social@daffy.org": {
+      "first_seen": "2026-11-26T07:40:02.568932+00:00",
+      "status": "SUCCESS",
+      "url": "https://daffy.activehosted.com/box.php?nl=3&c=846&m=1031&s=cc187178526b6656aa91f330330bf14a&funcml=unsub2&luha=1"
+    },
+    "info@quiverquant.com": {
+      "first_seen": "2026-11-26T07:40:05.357222+00:00",
+      "status": "SUCCESS",
+      "url": "https://quiverquant.beehiiv.com/unsubscribe/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWJzY3JpYmVyX2lkIjoiYzNmZjA0MDAtZDllMS00YzQ4LTk5Y2EtOTdkY2IxM2JlZGY0IiwicG9zdF9pZCI6IjQ1ZGYzMzcwLWFkMzItNDJmZC1hNzkyLTg4NWYwMjg5ZWNmNyIsImxhc3RfcmVzb3VyY2VfZ3VpZCI6IlBvc3Q6NDVkZjMzNzAtYWQzMi00MmZkLWE3OTItODg1ZjAyODllY2Y3In0.TvAGIAFbu48Pcu9QaBpHTwTXfTIeR6LsC7n4nT0nCik"
+    },
+    "promotions@thestranger.com": {
+      "first_seen": "2026-11-26T07:40:07.998135+00:00",
+      "status": "SUCCESS",
+      "url": "https://thestranger.us4.list-manage.com/unsubscribe?u=d7708ba310556d83ed7895c57&id=f68155f481&t=h&e=780549d19b&c=db37e97507"
+    },
+    "hello@email.bitrig.com": {
+      "first_seen": "2026-11-26T07:40:10.251530+00:00",
+      "status": "SUCCESS",
+      "url": "https://unsubscribe.resend.com/?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250YWN0SWQiOiJkZDFjN2E1MS03MDg2LTQxYmQtYTEzZC1lMWY0MTQ5Y2Y4NGIiLCJicm9hZGNhc3RJZCI6ImJiMjVjZGY4LTI0ZjktNDZkNC05OTExLWQ3MjU4ZTA1MDZhZCIsInRlYW1JZCI6IjkxODJjODYwLTk2MTQtNDc2MC05MTUwLWQzYWZiZjgwNzgxNCIsImV4cCI6MTgyNzE4MTA0Nn0.9CDOp-Nmr0d8NCot1pm2T8Y4YFWmHL6F9m33IJTXoQk"
+    },
+    "jlambro@guildmortgage.net": {
+      "first_seen": "2026-11-26T07:40:15.403358+00:00",
+      "status": "SUCCESS",
+      "url": "https://sites.totalexpert.net/email-preferences?j=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuYmYiOjE3OTU1NTgxMzYsImlzcyI6InRvdGFsZXhwZXJ0Lm5ldCIsImRhdGEiOnsibGVhZF9pZCI6MzY4MjM0NDIwLCJyZWNpcGllbnRfZW1haWwiOiJhbmFuZC5rakBnbWFpbC5jb20iLCJ1c2VyX2lkIjoyMjUzODA3MCwib3JnX2lkIjo2MzUsImRvbWFpbiI6Imd1aWxkbW9ydGdhZ2UubmV0IiwiZW1haWxfbG9nX2lkIjo0MzMwODgyNzc2fX0.achhIMEZGmJToZJwzuDm9LaH-_yP181AyZ-NSq1afFA"
+    },
+    "offers@alerts.offers.com": {
+      "first_seen": "2026-11-26T07:40:20.453134+00:00",
+      "status": "SUCCESS",
+      "url": "https://trk2.cp20.com/ocunsub?d7ahj--bs1-zbb38s4&sl=4b7&t=5&ac=g8re"
+    },
+    "averyi2@rentinquiries.com": {
+      "first_seen": "2026-11-26T07:40:23.626497+00:00",
+      "status": "SUCCESS",
+      "url": "https://sendgrid-webhook.meetelise.com/unsubscribe/one-click?token=eyJiIjoxMDM1NTY2LCJjIjo1OTM1MDgsImVtIjoiYW5hbmQua2pAZ21haWwuY29tIiwiaWF0IjoxNzk1NjQyMDM4LCJvIjoxMzEsInMiOiIzanRzZTlzb29xcTM2ejJnIiwic2MiOiJtYXJrZXRpbmciLCJ2IjoxfQ.ciByzWysf8GBxw_IFSXV7NeyAFl62wVJ0pU4EWH_VXI"
+    },
+    "events@ecovg.com": {
+      "first_seen": "2026-11-26T07:40:28.273542+00:00",
+      "status": "SUCCESS",
+      "url": "https://pitch-force.us12.list-manage.com/unsubscribe?u=87f6cae045ed97150f1969493&id=d92bc16951&t=h&e=7fa19e1e8e&c=892a1d0d63"
+    },
+    "candlelight@email.feverup.com": {
+      "first_seen": "2026-11-26T07:40:30.349146+00:00",
+      "status": "SUCCESS",
+      "url": "https://click.email.feverup.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiIxMDAwMDYwNDQiLCJzIjoiMTM3ODQ1ODAxNyIsImxpZCI6IjI5OSIsImoiOiIyMzQ0MzkzIiwiamIiOiI3MTUwIiwiZCI6IjEwMDIzMiJ9.FQAFGCl4pSFp-xAa2xJA_17NIY85LBamVTtKKk8qrao"
+    },
+    "newsletters-noreply@linkedin.com": {
+      "first_seen": "2026-11-26T07:41:07.065475+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://www.linkedin.com/series-notifications/?action=unsubscribe&memberToken=ADoAAACJqHEBLgvfJ8f_gxXaeuPEIouNDUp3wsU&newsletterId=6953437305957232640&newsletterTitle=Long"
+    },
+    "info-unexpectedproductions.org@shared1.ccsend.com": {
+      "first_seen": "2026-11-26T07:41:09.341189+00:00",
+      "status": "SUCCESS",
+      "url": "https://audience.constantcontact.com/preferences/unsubscribe?m=001ldfYLqMHmosYepYPSlwWxA%3D%3D&ca=bb9e920f-8d57-4c3a-bfff-c09839099966&c=33fdae00-3497-11e9-8e49-d4ae529a7ef1"
+    },
+    "programinfo@nasm.org": {
+      "first_seen": "2026-11-26T07:41:12.213598+00:00",
+      "status": "SUCCESS",
+      "url": "https://blog.clubconnect.com/hs/subscription-preferences/v2/unsubscribe-all?data=aM2L-Qv5HXFvW53rmVJ3-d088V3Qp8Z3FBZwxW3rsDZT5dSWPWW3LQJWV3WxMQXW7jg6-02vPvKRW5PRJZD85yXSfW34Thrv29BggbW2R_dbv3Rpf15W98WxMJ76xTz8W8YCWG315Ff2sW629Km28t6QpH21g3"
+    },
+    "noresponse@email.interactivebrokers.com": {
+      "first_seen": "2026-11-26T07:41:19.517827+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://www.interactivebrokers.com/email/unsubscribe/?t=AAAAAAAAAAKQ2LgjNjD4amUgdMhpcSCHXR%2BveHvP7aftiWWb1Gj9MVTg57mEOI2GtPfqxAw7eYji1UseOEnSwjwa1tr2t%2BhZ4xos84lmKAvzlB8tRzjG%2BFtdD0%2Fg3EQ23QdftIT%2FdW7cnhegJSW8QBx3zc62EpPLEHkUPBmA4O6RnIunSy9%2FC32Ezw%3D%3D"
+    },
+    "kimble@kimblegroup.com": {
+      "first_seen": "2026-11-26T07:41:23.463786+00:00",
+      "status": "SUCCESS",
+      "url": "https://kimblegroup.com/v1/redirect/unsubscribe?payload=Xl3y8zs92jnAQKJ6AJ9nkB2E722Yi4ekrGJvdWwk52_MAbgtc_AqzAnickl9S_cV0nz7mNWkNhZonkk1nmg9FRtmgyej35-7nB-tzfhKclOgraEsrg4zKT3VoyVLjkzK9mZjwfEMw87Tvj2ZqT2z93IM_fiwCKSPp-TfCb0oOhzTYS0LODZVHfHbTMU8jd5CEjNNkiRMsvuR6sZC7lBU3y-8fVnFJF3-JBSFCRzmdirP8AHlkwLx6L6vbZAPAA2BiKH9qs1jYAkwcFO0MThMccxhEAgJDmJwGl7lk81YMGRtHJOnI1NUQl-g7lAgvZwGM274w40ObHcDQxI2CQPc09irMxrjXi0uHh1zXGzLVyF67mdA-pu7IJRnByU6WIy_jdWa25ViqRHlOSveYemVbZ5B0qv50Bq1qeHrqyyK1Px0JEpGkkD4JGnSy3pSAlY5ACGfSyY4Ko-ZzKjeQa05wDI0pxDr856S8VMpnit2GuYrt-qafrjpindBLXYgYfxtQysAR_QHD4MDFStHfmevnP6VxIcr5qBTmR-feAGIgMMtG6luTqQl9cJBVb1wfEAX_ejsbtDj4GnS2HcZIpttQ3Q1BzTgYnzWQvX8r3vdXQ8FcL5LAi2QjSj5bCOdAf7lkcPCt-AIy6sX2W0N72WAZBEXQDonyYjPCvw8_XAK9ZFNjQWJQZNPb69sn7F0yMCEylM65GiB7Yl_Od9bFJ1TGRalkDgW-G_Jh4OEojfyaPRPZWdhMau8zlQfxIMTgEqaJAfE4EgZwrzOraPODkjOoZ2clKxJzdl-PzJhLClWe3yB1ulBcSOU3um4t_1pjcyfYNApXI2De6y5bkRJ4ddduA.Sw4uUYjlgeDciko7Ij7nRQ&dt=cont_regular"
+    },
+    "info@visbiome.com": {
+      "first_seen": "2026-11-26T07:41:28.560420+00:00",
+      "status": "SUCCESS",
+      "url": "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=MCHu8Z&c=01EQV1MQFMSHC5XD8DYVVCCZD9&k=707bba514c0ad369efc88b8d7980a67e&st=gAAAAABrBzOt26QNkyGx81diZflbgJv4jAB2nv6-stqLj0ngzCIufg18hbo4i8gt_PErW0DL_nl9_2mDt06hutdt36fGFuQ30bp7NahhI7KSuxXw3yP3W4M%3D&m=01M5WPQD0V87H2DS7JMHEW6YDS&r=01M8A23J8SVRG45XKM27MQ22C8"
+    },
+    "notifications@mail.creditkarma.com": {
+      "first_seen": "2026-11-26T07:41:35.301462+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://www.creditkarma.com/notifications-preferences/direct-unsubscribe?forwardCtPayload=true&ctPayload=H4sIAAAAAAAAA2WQS2scMRCE%2F0ufx6weM3odEwi%2BOQTnFMIitVq28Iy0kTTLGuP%2FHvwgJM6poeqjq7t%2BPEGO4CChN0zqoIKUinNmQ0w4c2stkZoDhwlGB8e1XZSUs1gmODU6f1orPoAr%2B7pO4PdxXxs4GLSdVj%2FoavPF31GDCaIf%2Ftr3e3CgfUhRiYiRG5akFVZboXEWi9LKCvZOg3sCrGVQGcf3eft4InBAm88rTH%2FcNZeHW7oMcPC99D10bDnQX0DHRlTAATaKeRy2WvKoLZe7A%2F3ac%2FKXg0esexlXuNZO8fAxohOOXF9WXJOPrx%2BllS7HPtqXTGtkHBx8bTXub9wHWzJwoFALxqzhIRmjMc2EGLgMAv0yq6SWhYkoiLQng0Ypy5i13lKIiNIYBRP0xz5oO9KZyvhc40sZ36hTO1M83pzGzT7%2Bg17vB7f8q781KZ6ff%2F4GkmSNEgECAAA%3D&trackingId=5584faa431b6dc77f1639bca062b40e731ebef900de09572b22f59d5c44de8c31000&preferences=CREDIT_MONITORING&notificationId=6c7200981bf887cf4eccb13b2ca546f65502d2ee7ae8c86690099a9ebdcc3886&content_link=https%3A%2F%2Fwww.creditkarma.com%2Fnotifications-preferences%2Fdirect-unsubscribe%3FforwardCtPayload%3Dtrue%26ctPayload%3DH4sIAAAAAAAAA2WQS2scMRCE%252F0ufx6weM3odEwi%252BOQTnFMIitVq28Iy0kTTLGuP%252FHvwgJM6poeqjq7t%252BPEGO4CChN0zqoIKUinNmQ0w4c2stkZoDhwlGB8e1XZSUs1gmODU6f1orPoAr%252B7pO4PdxXxs4GLSdVj%252FoavPF31GDCaIf%252Ftr3e3CgfUhRiYiRG5akFVZboXEWi9LKCvZOg3sCrGVQGcf3eft4InBAm88rTH%252FcNZeHW7oMcPC99D10bDnQX0DHRlTAATaKeRy2WvKoLZe7A%252F3ac%252FKXg0esexlXuNZO8fAxohOOXF9WXJOPrx%252BllS7HPtqXTGtkHBx8bTXub9wHWzJwoFALxqzhIRmjMc2EGLgMAv0yq6SWhYkoiLQng0Ypy5i13lKIiNIYBRP0xz5oO9KZyvhc40sZ36hTO1M83pzGzT7%252Bg17vB7f8q781KZ6ff%252F4GkmSNEgECAAA%253D%26trackingId%3D5584faa431b6dc77f1639bca062b40e731ebef900de09572b22f59d5c44de8c31000%26preferences%3DCREDIT_MONITORING%26notificationId%3D6c7200981bf887cf4eccb13b2ca546f65502d2ee7ae8c86690099a9ebdcc3886"
+    },
+    "email@a.grubhub.com": {
+      "first_seen": "2026-11-26T07:41:39.061730+00:00",
+      "status": "SUCCESS",
+      "url": "https://01.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%245vM3o0HmFWqqaucAVFFObQ%3D%3D%24LWmFt5yKJhDTx5IIWV1ywzusCL9V40J6hnPY6eOqPWVdR9aQESjyAVtzGn%2BM%0A131C8bWOP6eYREyUtall0YPw4ZVKlemtJqw4kfGm7S1aY%2BkPGG5HqrupBjKJ%0AujfxdYmwDJk6Z1%2FgMy62BAyW4MvU1F20qVIBhendDO8SUeXc4pY5sE891OGV%0AQUXDhluRTK5ZygD5W5cRT1BV74PNpaKqIpqr0rbEdL2Tz93Hu1XTaGZTnn9I%0APJnteJ3zSUqTRLjWKvOhBAOZz%2B0TovgjMyq9H5VjogX0KMooIaEE8DOP4uNR%0A%2FrehvpCYbTpvZ9IUTN1Wmb996eQd%2BMeKbr8%2BhYOB6qpVszGWRzuRxbJubgss%0AwRAnePRrBxZB5aSK7fpmmUz9&1=1"
+    },
+    "christianbooknews@christianbook.com": {
+      "first_seen": "2026-11-26T07:41:43.359837+00:00",
+      "status": "SUCCESS",
+      "url": "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=VPcsZi&c=01M0K3TPMKXQVVHAYDH2EZC86T&k=3e5fe71b21b4c73fb9744d5a008afe87&st=gAAAAABrBx87hbvIGdV9CyYt9rnGSAfoQKJUkOP6BqgRuS5FieZNyRoHwa1MBCe7P0KJ5VQE_sHjNT0aJoPntVkr9KPrRPh5qdfpFdY4kXmEVlesKbhJHGE%3D&m=01M86SVVYMBEZDWP7PWY5BFYJ2&r=01M89WZS68HDNZ7SK3DB025YC0"
+    },
+    "abukowski@loandepot.com": {
+      "first_seen": "2026-11-26T07:41:54.982860+00:00",
+      "status": "SUCCESS",
+      "url": "https://sites.totalexpert.net/email-preferences?j=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJuYmYiOjE3OTU1NjE0OTMsImlzcyI6InRvdGFsZXhwZXJ0Lm5ldCIsImRhdGEiOnsibGVhZF9pZCI6MzMyMzQwODExLCJyZWNpcGllbnRfZW1haWwiOiJhbmFuZC5rakBnbWFpbC5jb20iLCJ1c2VyX2lkIjoyMjE4OTk0MSwib3JnX2lkIjozNSwiZG9tYWluIjoibG9hbmRlcG90LmNvbSIsImVtYWlsX2xvZ19pZCI6NDMzNjQzNjM2M319.m2xYKTTJ9o6BmbcNal5-tnWt9wRg3B1pvHyshT7r6CE"
+    },
+    "noreply@m.atomtickets.com": {
+      "first_seen": "2026-11-26T07:41:58.952791+00:00",
+      "status": "SUCCESS",
+      "url": "https://01.emailinboundprocessing.com/enc_user/list_unsubscribe?d=%241%24B3t40LGI3%2FUA0YfAPglKfA%3D%3D%24I5WZhrp5Bsgnqcg3jOEW8LlkkOgt9adDohV4A0Msuqss%2FNnJmnWas%2B5laaQJ%0ACjDNPOPdsKSdz49kwQbLJaSUgxNyed%2B%2Fi55T8VRIqMAETqa0A7ZdgI6TXgwS%0Apsj5xrPANDKOytHo0NB5cdtueRRG%2BNxiEjt33CZJcaI7v7A%2Biv2QJwTI6c6T%0AP4LE6ykv3JnRcHWht2056thlYvQqyxr0DZRP%2BjZ0Y9%2FkzkfLJ2J3DowjJQfQ%0AkKZsZL5EceViETJ4sWox1PQt4G3ddD1orRJiEDpCuUAwulqDWjkFMDXuKQCs%0ARM8fFhHO1JmtLO3GGfZs&1=1"
+    },
+    "thewalkclb.gmail.com@mrjeux.sqspmail.com": {
+      "first_seen": "2026-11-26T07:42:01.495770+00:00",
+      "status": "SUCCESS",
+      "url": "https://campaign-preferences.com/unsubscribe/HRxQmLgNCQWod7qLaml-Y7BM8QNfUzJq0GvTINnD2qA3YC13_FGmvt_ITihUO9GukkiA5lrozSpKBVZtaC9MVJ0ZxZsqiBoa2kc44QMop37py9OTn1QuzjJqUNeQUS5-AboiiDKd3MKpGMO51zc6vQAbQSXpiiL1bpd1wcQLrR8VVbyzHknH9B67ZbeJ96S0Kip-zL_je4BoCwt9PS8y2OiyQGZIfQNa4yXZ9LJ_ttS6lTXt4JMANanxilsCfmAxldI18M64ujmq1O6Kh9JWAFKz39wLPLOdDyT1Odp3_XBPU9F6KQ4s4h1BLCwAUtxxUWMzIwutYOBO8k-ce13PV1R9RkNe_CxgvuRG5Y4fmx5fNlEZG9aqTfQ="
+    },
+    "ramit.sethi@iwillteachyoutoberich.com": {
+      "first_seen": "2026-11-26T07:42:03.930206+00:00",
+      "status": "SUCCESS",
+      "url": "https://hs-43794645.s.hubspotemail.net/subscription-preferences/v2/unsubscribe-all?data=aM2L-Qv50_VQMcg6pnjf1XJW7R8P673-kzxxW2ZTHDZ2ry9NcW1p97dp8lXT13W4P__HK2nfWd_W71YhcR6fxvmcW9bT90L6LCFYHW125plW71_KwLW5sqD-63zcg8HW1S_CdC6Q67kDW7sSnF94dM7K9n6cbzHx2P3"
+    },
+    "editors-noreply@linkedin.com": {
+      "first_seen": "2026-11-26T07:42:13.858349+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://www.linkedin.com/mysettings-api/settingsApiEmailSubscriptionPost?lipi=urn%3Ali%3Apage%3Aemail_email_editorial_suggested_top_conversations_01%3Bh1lkXcVCRCC1CXFS69PE9g%3D%3D&midToken=AQHXayMFJSwiRQ&midSig=0iPGPZKd7CFIw1&trk=eml-email_editorial_suggested_top_conversations_01-oneClickUnsub-0-oneClickUnsub&trkEmail=eml-email_editorial_suggested_top_conversations_01-oneClickUnsub-0-oneClickUnsub-null-5dd2p~mwwdzeit~yb-null-null&eid=5dd2p-mwwdzeit-yb&loid=AQEblYEjVw66CwAAAaITzZ_pPcgYzjNb3TPaN5Pz_KbYSUhwxUQQ7bIL5Aekwh24qHh25eznxoL_ufRxhu6Iy6VyPa6SRJGLmycnuaigULhyNzYtmWE"
+    },
+    "info@thestreamable.com": {
+      "first_seen": "2026-11-26T07:42:18.423192+00:00",
+      "status": "SUCCESS",
+      "url": "https://u32998914.ct.sendgrid.net/u/1/32998914.X6v8XhEeo7YMJpGt-i5tyEPcHiIuEBiA37Y3adu-_nloMDAwdTAwME_lXdOP_H_0UO23HcLrYYB0SiMrfrOWV3NM1z9KG7Gd7XvYqcTdiFt-KatdqxvIYeIvPWoS-W4N0zPR-hLctVxU_56qcWPDIz380_3iYo2_sN0240qEWbGO12D59s_JHFn-MPA-ZQ3v9qv5hSI9OeIvwAC6dK8nHEUc4B1ZLKHbYqRLhx9FA67nrTv58geA1AuMFD1HwRvgg3QWKhNLsRAxEtB75rndfhWrCx7pIN4A3thwO1dPhZLIotsCYylaYmGS6xhafynEdjkqi4LgVsI=.ZedvciUYmqRnTXqLt4EUyf1NFGQnMjSgWQ5Fxd9ddj9oMDAwdTAwMG9mH2jyIqgSsUkIBcCe_T-xujPWYLYCks_ORU9HGBhBq-UkHKfNVhqrmeozRkcHVg-zEgq-nfB2qVx8JOQ54D88uJ4zxTp1w8NzgCGyoxYCHF2uQ7g_gESwLTkRbdbFJ6DPQQPSYlQ2ElIURAvF_hshlvx7npa2lZjUHUniqrxKwOkRrZ-GbjSF_scqEgA2PXJLm7vRCQA6e6JJ_aQWM6_S3IBFkYxBp98tPAOc8v90wg48YaRBwkvAYmsvpNF7-A=="
+    },
+    "noreply@email.yourcarpartners.com": {
+      "first_seen": "2026-11-26T07:42:23.195050+00:00",
+      "status": "SUCCESS",
+      "url": "https://click.email.yourcarpartners.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI1MTQwMDU1MjciLCJzIjoiMzc1NjQxNzUiLCJsaWQiOiIxODA1IiwiaiI6IjEwODM2OTgiLCJqYiI6IjIwMDEiLCJkIjoiMTEwMDcyIn0.kM2A9YxG0xXfHDzI81nzAwaR3UlZsKRfnU6gAEPpr4k"
+    },
+    "pragmaticengineer@substack.com": {
+      "first_seen": "2026-11-26T07:42:29.270875+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://newsletter.pragmaticengineer.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjYyOTEyNjYsImlhdCI6MTc5NTYyNzk4OCwiZXhwIjoxODI3MTYzOTg4LCJpc3MiOiJwdWItNDU4NzA5Iiwic3ViIjoiZGlzYWJsZV9lbWFpbCJ9.4ophGI0TnfG_a6NhmthJaIslzfHhkHEMipv-qJceSO4&all_sections=true"
+    },
+    "no-reply@mail.nordvpn.com": {
+      "first_seen": "2026-11-26T07:42:43.121058+00:00",
+      "status": "SUCCESS",
+      "url": "https://preference-center.nordsec.com/notifications/unsubscribe?user_id=93607bea-a1c0-42fb-bdc3-e7da23a922a2&group_id=71875493-e85a-4de9-988b-f525fcd1a111"
+    },
+    "hello@shopkynah.com": {
+      "first_seen": "2026-11-26T07:42:45.082327+00:00",
+      "status": "SUCCESS",
+      "url": "https://manage.kmail-lists.com/subscriptions/unsubscribe?a=N5VTe9&c=01KYX5SE0C9SS08GSR82ZGNPS9&k=5c29b1aa32707fb96456098c66361641&st=gAAAAABrBxC85b05LfsD4pFrc1blaSCPy60xVfBEeacZerD4x6KgyEkEJhihCZG3TLT-wb4iwGbUrzaSCekhR8JilQaMChd34wRHTRb_vudgWz8nAzqky00%3D&m=01M87GKXH26NBBX9WM480HAQDA&r=01M89SH45TWNZ48A1K1RKEVXVE"
+    },
+    "newcomer@substack.com": {
+      "first_seen": "2026-11-26T07:42:47.826903+00:00",
+      "status": "SUCCESS",
+      "url": "https://www.newcomer.co/action/disable_email/disable?token=eyJ1c2VyX2lkIjo0ODg5NTI2LCJwb3N0X2lkIjoyMjY0MjUyNzEsImlhdCI6MTc5NTYyNTMxNSwiZXhwIjoxODI3MTYxMzE1LCJpc3MiOiJwdWItODI0MTYiLCJzdWIiOiJkaXNhYmxlX2VtYWlsIn0.4JT8YXzaPDDvp34rValZZq2yTh3xElsdwqNDoXkO9gM&all_sections=true"
+    },
+    "noreply@polymarket.com": {
+      "first_seen": "2026-11-26T07:42:51.675899+00:00",
+      "status": "SUCCESS",
+      "url": "https://e.customeriomail.com/unsubscribe/dgTlywsDAPncowP43KMDAaITkfexf8ZXJTU3Icv9Hg==?sig=506ed12b2ea0931bba655b6bb455e218"
+    },
+    "info-newindiaabroad.com@shared1.ccsend.com": {
+      "first_seen": "2026-11-26T07:42:54.833112+00:00",
+      "status": "SUCCESS",
+      "url": "https://audience.constantcontact.com/preferences/unsubscribe?m=001_y_e_hV3K1rofqMGQLj-Dg%3D%3D&ca=43d5fe24-96ac-42de-beda-6b3a31815077&c=a8e24e92-7175-11f1-ae85-02420a320002"
+    },
+    "hello@ezra.com": {
+      "first_seen": "2026-11-26T07:42:57.272980+00:00",
+      "status": "SUCCESS",
+      "url": "https://email.ezra.com/unsubscribe/dgSvzgkLAMTyA8PyAwGiE4tJp2-B_pPKgynSJBc=?sig=c47ed1858b4177cbeadfae323dbd3d85"
+    },
+    "yeah@pointsyeah.com": {
+      "first_seen": "2026-11-26T07:42:59.654055+00:00",
+      "status": "SUCCESS",
+      "url": "https://balboai.eomail1.com/unsubscribe?ep=1&l=d30c7d2a-f38b-11ed-be68-cd1701ef4139&lc=86091a6c-8f37-11ef-9174-05e719d26467&p=ac3f68de-e8e6-11f1-bbd5-4706b2085d13&pt=campaign&pv=5&spa=1795622349&t=1795624021&s=8948e858cbc864bdbdd3a0025b6a9c3fdda47e4f0f3616c0e6a464a3f6142ee0"
+    },
+    "news@nvidia.com": {
+      "first_seen": "2026-11-26T07:43:03.197293+00:00",
+      "status": "SUCCESS",
+      "url": "https://go.nvidianews.com/u/MTU2LU9GTi03NDIAAAGlsnRqPP7F-BAWZiEwqVLqoHRiBEXu7DMZo6vnL_mEVZd_oNgUfsUmvtORfpZ29KmCMcl3FZc=?emailAddress=MTU2LU9GTi03NDIAAAGlsnRqO2HrpGAOCmuVhS84NApElEZOaZjWCg-V5pt9BQhaBNCkJJd2Y6giNsk2mTdTDBI"
+    },
+    "no-reply@nutritionfacts.org": {
+      "first_seen": "2026-11-26T07:43:09.934138+00:00",
+      "status": "USER_SKIPPED",
+      "url": "https://nutritionfacts.us5.list-manage.com/unsubscribe?u=c1bae6687e1e6ab175fb56913&id=40f9e497d1&t=h&e=91c725fe85&c=2dfd6acae8"
+    },
+    "noreply@thepurse.co": {
+      "first_seen": "2026-11-26T07:43:14.364107+00:00",
+      "status": "SUCCESS",
+      "url": "https://www.thepurse.co/unsubscribe/?uuid=bda196cb-53c3-465c-a664-15d9fa3abeb3&key=3791a3e15d0961e01081a1c6d7364ebb605877d5397e6116c2700afa121c873a&newsletter=2d70d057-fa31-4a4f-a94c-04e424635d8b"
+    },
+    "cs@m.coveros.com": {
+      "first_seen": "2026-11-26T07:43:17.210085+00:00",
+      "status": "SUCCESS",
+      "url": "https://email.coveros.com/u/MzM1LUZFTC0yMTUAAAGlsjQ_dx9OASVPJKdXWfEXUlBtYRnN7sBpWfyVrnFZ_XHZuTH-KvxDDdBde5IdQAGoHW5rbh4=?emailAddress=MzM1LUZFTC0yMTUAAAGlsjQ_d8XOUz3RJguPk8TnUeTlOiEaDx4j8iTj6y-wH8OoKCKQTPmk_Ijog6sU3jEewfI"
+    },
+    "theventurecrew@substack.com": {
+      "first_seen": "2026-11-26T07:43:19.970849+00:00",
+      "status": "SUCCESS",
+      "url": "https://www.venturecurator.com/action/disable_email/disable?token=eyJ1c2VyX2lkIjoyNTg3NDk0ODksInBvc3RfaWQiOjIyNTg5NDM5OSwiaWF0IjoxNzk1NjE4NjYyLCJleHAiOjE4MjcxNTQ2NjIsImlzcyI6InB1Yi0xNTU1OTg0Iiwic3ViIjoiZGlzYWJsZV9lbWFpbCJ9.dMp8HwWCMtwf14eDdMyr48_yVhu3IhZIRwCGzr6UIr8&all_sections=true"
+    }
+  }
+}
